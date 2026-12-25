@@ -1,0 +1,7 @@
+graph,distribution,mean_energy,entropy_nats,effective_states,activity_flips_per_time,initial_dS_dt,support_size
+ring,minimum_activity,-0.52867540,0.60482756,1.83093646,1.72411361,0.00000000,2
+ring,maximum_activity,-0.52867540,0.60482756,1.83093646,1.72411361,0.00000000,2
+ring,maximum_entropy_gibbs,-0.52867540,3.29490069,26.97473516,1.72411361,0.00000000,64
+3_regular,minimum_activity,-0.51056497,0.57908474,1.78440449,1.57804805,0.00000000,2
+3_regular,maximum_activity,-0.51056497,0.62276054,1.86406678,1.82204143,0.00000000,2
+3_regular,maximum_entropy_gibbs,-0.51056497,3.22419663,25.13337453,1.72860346,0.00000000,64

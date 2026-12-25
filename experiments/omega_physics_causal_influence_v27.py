@@ -18,7 +18,7 @@ def make_edges(n, family):
     if family == "hub_ring":
         e={(0,i) for i in range(1,n)}
         for i in range(1,n):
-            e.add(tuple(sorted((i,1+(i%(n-1)))))
+            e.add(tuple(sorted((i,1+(i%(n-1))))))
         return sorted(e)
     raise ValueError(family)
 
